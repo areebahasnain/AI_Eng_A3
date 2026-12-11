@@ -3,11 +3,9 @@ title: "MCP RAG from scratch"
 description: "Understand MCP by writing it yourself. Build an MCP server and client by hand, from raw JSON-RPC over stdio to a working RAG loop with ChromaDB and a local LLM on Ollama. Free, open source, educational. English and Japanese."
 permalink: /
 ---
-![MCP RAG from scratch](docs/images/top.png)
 
 # MCP RAG from scratch
 
-**English** · [日本語](README-jp.md)
 
 > The documentation reads better on **[GitHub Pages](https://t-ishii66.github.io/mcp-rag-from-scratch/)**.
 
