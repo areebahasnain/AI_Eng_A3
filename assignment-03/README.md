@@ -172,3 +172,13 @@ docker compose exec app uv run pytest
 ```
 
 They all pass even without Ollama.
+
+## Offline walkthrough demo
+
+Run the actual Python ReAct controller with deterministic scripted model decisions and clearly labeled mock MCP results (no Docker, Ollama, or ChromaDB required):
+
+```powershell
+python tools/offline_agent_walkthrough.py
+```
+
+This demonstrates control flow only. It is not evidence of live model or vector retrieval behavior. For the full live demo, follow [DEMO_SCRIPT.md](DEMO_SCRIPT.md).

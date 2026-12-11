@@ -56,3 +56,7 @@ Run one unsupported question such as “Is there a cat play area?” Confirm the
 - [ ] Unsupported question answered without an invented policy
 - [ ] Step-limit behavior or corrective handling shown
 - [ ] Report updated with observed outputs and any deviations
+
+## Offline control-flow preview
+
+For a dependency-free preview before the live environment is available, run python tools/offline_agent_walkthrough.py. It exercises the agent controller with scripted model decisions and mock tool results. The console labels these as offline fixtures; do not present them as live retrieval or model output. This preview does not satisfy the live recording checklist above.
