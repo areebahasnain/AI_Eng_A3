@@ -1,6 +1,6 @@
 # The Wandering Kettle - Knowledge Assistant
 
-AI Engineering, Assignment 03 - **Hamza Sheikh**
+AI Engineering, Assignment 03
 
 A local question-answering assistant for a fictional cafe: vector search (ChromaDB + E5),
 retrieval exposed through MCP, an LLM (Qwen3 1.7B via Ollama) that answers from the retrieved
