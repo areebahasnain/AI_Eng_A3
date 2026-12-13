@@ -75,15 +75,5 @@ download. They check the plumbing: chunking, the MCP server (in-process and over
 the grounding check, and the ReAct loop driven by a scripted LLM. They do **not** measure E5 retrieval
 quality or Qwen answer quality; that is what the demo and logs are for. Never use the `hash`
 backend for results.
+it.
 
-## Notes
-
-- Results in the report and video must come from your own run with E5 and Qwen.
-- The small model can still misread a passage. The grounding check and the CONFIRMED / NOT CONFIRMED
-  answer format reduce this but do not remove it.
-
-## Credits
-
-- Starter project: [t-ishii66/mcp-rag-from-scratch](https://github.com/t-ishii66/mcp-rag-from-scratch)
-- [ChromaDB](https://docs.trychroma.com/), [Model Context Protocol](https://modelcontextprotocol.io/),
-  [multilingual-e5-small](https://huggingface.co/intfloat/multilingual-e5-small), [Ollama](https://ollama.com/)
